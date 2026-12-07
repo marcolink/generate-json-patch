@@ -1,3 +1,9 @@
+## [1.2.12](https://github.com/marcolink/generate-json-patch/compare/v1.2.11...v1.2.12) (2026-12-07)
+
+### Bug Fixes
+
+* preserve array changes at maxDepth ([#25](https://github.com/marcolink/generate-json-patch/issues/25)) ([f9b5b2b](https://github.com/marcolink/generate-json-patch/commit/f9b5b2b8a06f4e8af0875b318c7693b5a8d9f73b)), closes [#24](https://github.com/marcolink/generate-json-patch/issues/24)
+
 ## [1.2.11](https://github.com/marcolink/generate-json-patch/compare/v1.2.10...v1.2.11) (2026-12-07)
 
 ## [1.2.10](https://github.com/marcolink/generate-json-patch/compare/v1.2.9...v1.2.10) (2026-11-24)
